@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/Scripts/main.scpt</key>
 		<data>
-		1dK7GsK0AvMGGLHkTyvozTOhGSM=
+		fPRMJxsrJ9luqYsDALuNVk3OiWg=
 		</data>
 		<key>Resources/applet.icns</key>
 		<data>
@@ -14,11 +14,11 @@
 		</data>
 		<key>Resources/applet.rsrc</key>
 		<data>
-		877ZnYk0C9nu09Mu5hROkv07BXU=
+		qjS+FmiHvNMntZsko59o1uT400k=
 		</data>
-		<key>Resources/description.rtfd/TXT.rtf</key>
+		<key>Resources/open_folder.js</key>
 		<data>
-		zVa782ehNqArcc0CLAK2tfVc5tA=
+		dY+USdPc8jOv3Lsu4Cy1AtEDFp4=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -27,11 +27,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1dK7GsK0AvMGGLHkTyvozTOhGSM=
+			fPRMJxsrJ9luqYsDALuNVk3OiWg=
 			</data>
 			<key>hash2</key>
 			<data>
-			HCgezimWEUqOYnksOYkYzPhOr1hdxZhi/zbt9n18XVA=
+			578Xq+XRT5t6sOKfGJh1eK9P99q1UUr9e07KT6HoL4c=
 			</data>
 		</dict>
 		<key>Resources/applet.icns</key>
@@ -49,22 +49,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			877ZnYk0C9nu09Mu5hROkv07BXU=
+			qjS+FmiHvNMntZsko59o1uT400k=
 			</data>
 			<key>hash2</key>
 			<data>
-			xmTPCFjZcuA98MoOaTPUGjmtyvTkwxK1CCkL5UnZmW0=
+			tkqahPABqXhYjXiYQOI+1pI0plUvyhnqkjvI403wT7c=
 			</data>
 		</dict>
-		<key>Resources/description.rtfd/TXT.rtf</key>
+		<key>Resources/open_folder.js</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			zVa782ehNqArcc0CLAK2tfVc5tA=
+			dY+USdPc8jOv3Lsu4Cy1AtEDFp4=
 			</data>
 			<key>hash2</key>
 			<data>
-			E2Of5u5DgQzKUK7JRt9vkPRgZy0Rfo/8wBH7NBpsx/0=
+			/AwqX9NDdFxj0yppL1oRck9+9uIdi/+e3ppABdGhjKg=
 			</data>
 		</dict>
 	</dict>

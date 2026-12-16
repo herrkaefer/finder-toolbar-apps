@@ -27,7 +27,7 @@ Open [iTerm2](https://iterm2.com/) and change to the current Finder directory.
 Open selected folder or file with [Cursor](https://www.cursor.com/) in one click.
 
 ### OpenWithAntigravity
-Open selected folder or file with Antigravity in one click.
+Open the selected folder, or the selected file's project, in Antigravity.
 
 ### OpenWithVSCode
 Open selected folder or file with [Visual Studio Code](https://code.visualstudio.com/) instantly.
